@@ -1,0 +1,91 @@
+/* ===============================================
+   ESTILOS - PawStore Chile
+   Paleta de colores: morado + blanco
+   =============================================== */
+
+:root {
+    --morado-oscuro: #4b1d78;
+    --morado-principal: #7c3aed;
+    --morado-claro: #c4b5fd;
+    --morado-fondo: #f5f3ff;
+    --blanco: #ffffff;
+    --texto: #2e1065;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Verdana, Arial, sans-serif;
+    background-color: var(--morado-fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* ===== Encabezado general del sitio ===== */
+header {
+    background: linear-gradient(135deg, var(--morado-oscuro), var(--morado-principal));
+    color: var(--blanco);
+    padding: 2.5rem 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--morado-claro);
+}
+
+/* ===== Contenedor principal ===== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+/* ===== Estilo general de cada sección ===== */
+section {
+    background-color: var(--blanco);
+    border-left: 6px solid var(--morado-principal);
+    border-radius: 10px;
+    padding: 1.8rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15);
+}
+
+section h2 {
+    color: var(--morado-oscuro);
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--morado-claro);
+    padding-bottom: 0.5rem;
+}
+
+section img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+section p {
+    margin-bottom: 0.8rem;
+}
+
+/* ===== Pie de página ===== */
+footer {
+    text-align: left;
+    padding: 1.5rem;
+    background-color: var(--morado-oscuro);
+    color: var(--blanco);
+    font-size: 0.9rem;
+}
